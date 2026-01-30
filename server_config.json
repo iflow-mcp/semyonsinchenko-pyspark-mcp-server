@@ -1,0 +1,1 @@
+{"serverConfig": "{\"mcpServers\":{\"pyspark-mcp\":{\"command\":\"uvx\",\"args\":[\"--from\",\"iflow-mcp_SemyonSinchenko_pyspark-mcp\",\"-m\",\"pyspark_mcp_server.mcp_server\",\"--transport\",\"http\",\"--host\",\"127.0.0.1\",\"--port\",\"8091\"],\"values\":{}}}}"}

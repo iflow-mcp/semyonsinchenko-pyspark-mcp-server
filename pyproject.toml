@@ -1,5 +1,5 @@
 [project]
-name = "pyspark-mcp"
+name = "iflow-mcp_SemyonSinchenko_pyspark-mcp"
 description = "Minimal PySpark MCP server inspired by LakeSail"
 requires-python = ">=3.11,<4.0"
 dependencies = [
@@ -19,7 +19,7 @@ keywords = [
     "ai"
 ]
 packages = [
-    { inlucde = "pyspark_mcp_server" }
+    { include = "pyspark_mcp_server" }
 ]
 classifiers = [
     "Development Status :: 4 - Beta",
